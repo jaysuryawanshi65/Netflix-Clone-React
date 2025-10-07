@@ -1,16 +1,70 @@
-# React + Vite
+# Netflix Clone (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Netflix web application clone built with React.  
+This project replicates the core features of Netflix, including user authentication, browsing movies/shows, and a modern UI.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[netflix-clone-react-green-eight.vercel.app](https://netflix-clone-react-green-eight.vercel.app)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User authentication (Sign up, Sign in, Sign out)
+- Browse movies and TV shows
+- Responsive design for all devices
+- Firebase integration for authentication and data storage
 
-## Expanding the ESLint configuration
+## Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<!-- Add screenshots of your app here if available -->
+
+## Getting Started
+
+### 1. Clone the Repository
+
+```sh
+git clone https://github.com/jaysuryawanshi65/Netflix-Clone-React.git
+cd Netflix-Clone-React
+```
+
+### 2. Install Dependencies
+
+```sh
+npm install
+```
+
+### 3. Firebase Configuration
+
+This project requires a Firebase configuration file that contains sensitive information.
+
+- Copy the file `@firebase.example.js` and rename it to `@firebase.js`.
+- Fill in your actual Firebase project credentials in `@firebase.js`:
+
+```js
+export const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_AUTH_DOMAIN",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_STORAGE_BUCKET",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID",
+};
+```
+
+**Do not share your real API keys publicly.**
+
+### 4. Start the Project
+
+```sh
+npm start
+```
+
+The app will run locally at [http://localhost:3000](http://localhost:3000).
+
+## Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+## License
+
+[MIT](LICENSE)
